@@ -1,0 +1,18 @@
+@font-face{font-family:Fredoka;src:url(../fonts/fredoka-latin.woff2) format('woff2');font-weight:300 700;font-display:swap}
+:root{--k:#13294b;--cream:#fff8e8;--sun:#ffc93c}
+*{box-sizing:border-box}
+html{background:#0b2545}
+body{margin:0;min-height:100vh;font:17px/1.6 Fredoka,system-ui,sans-serif;color:var(--k);
+  background:radial-gradient(circle at 15% 10%,rgba(76,201,240,.25) 0 90px,transparent 91px),radial-gradient(circle at 90% 30%,rgba(255,143,216,.2) 0 60px,transparent 61px),linear-gradient(180deg,#1c6fb8,#0b2545);
+  padding:calc(16px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
+main{max-width:720px;margin:0 auto;background:var(--cream);border:3px solid var(--k);border-radius:26px;box-shadow:0 8px 0 var(--k),0 24px 50px rgba(0,0,0,.35);padding:24px 22px 28px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.top img{height:44px}
+.back{display:inline-block;background:#fff;color:var(--k);border:3px solid var(--k);border-radius:99px;box-shadow:0 4px 0 var(--k);padding:6px 14px;font-weight:700;text-decoration:none}
+h1{font-size:34px;line-height:1.1;margin:14px 0 4px;color:var(--sun);-webkit-text-stroke:6px var(--k);paint-order:stroke fill;text-shadow:0 4px 0 var(--k)}
+h2{font-size:21px;margin:26px 0 6px}
+.date{color:#5b6a85;margin:0 0 14px}
+a{color:#1061b0}
+nav.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:28px;padding-top:14px;border-top:2px dashed rgba(19,41,75,.2);font-weight:600}
+ul{padding-left:1.2em}li{margin:4px 0}
+.box{background:#fff;border:2.5px solid var(--k);border-radius:16px;padding:12px 16px;margin:14px 0}
